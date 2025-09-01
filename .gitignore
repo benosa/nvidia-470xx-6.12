@@ -1,0 +1,20 @@
+# Local workspace and artifacts
+work/
+*.run
+*.log
+*.tar.*
+*.xz
+*.zst
+
+# Kernel build artifacts
+*.o
+*.ko
+*.ko.*
+*.cmd
+Module.symvers
+modules.order
+
+# Misc
+.DS_Store
+.idea/
+.vscode/
